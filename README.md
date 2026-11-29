@@ -1,3 +1,7 @@
+# PNT Java Midterm 2022
+
+A Fall 2022 Java coursework repository that preserves the midterm assignment and starter materials. The original instructions below explain how to add the bundled JARs to an IntelliJ IDEA project.
+
 ## Fall 2022 - Java
 
 
