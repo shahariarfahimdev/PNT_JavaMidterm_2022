@@ -49,3 +49,9 @@ present your solutions.
 
 
 #### ***ENJOY THE PROCESS & GOOD LUCK!***
+
+## Portfolio navigation
+
+**Learning archive · Project 26 of 27.** Earlier Java midterm coursework and starter materials.
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
